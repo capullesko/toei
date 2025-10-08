@@ -4,13 +4,13 @@ body {
     text-align: center;
     font-family: "Bebas Neue", sans-serif;
     padding-left: 18%;
-    padding-top: 8%;
+    padding-top: 5%;
     }
 
 .izq {
     display: block;
-    width: 35%;
-    margin-left: 7%;
+    width: 45%;
+    margin-left: %;
 }
 
 h1 {
@@ -46,8 +46,8 @@ p {
 }
 
 .der img {
-    width: 85%;
-    margin-top: 14%;
+    width: 100%;
+    margin-top: 20%;
     margin-left: -20%;
 
 }
