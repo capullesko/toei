@@ -1,0 +1,53 @@
+body {
+    background-color: #add8e6;
+    display: flex;
+    text-align: center;
+    font-family: "Bebas Neue", sans-serif;
+    padding-left: 18%;
+    padding-top: 8%;
+    }
+
+.izq {
+    display: block;
+    width: 35%;
+    margin-left: 7%;
+}
+
+h1 {
+    color: white;
+    font-weight: 800;
+    font-style: normal;
+    text-decoration: none;
+    font-size: 200px;
+    width: 100%;
+    text-align: right;
+}
+
+h2 {
+    font-size: 54.1px;
+    font-weight: 100;
+    margin-top: -24%;
+    width: 100%;
+    text-align: right;
+}
+
+p {
+    font-family: "Roboto Condensed", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    font-size: 20px;
+    width: 100%;
+    text-align: right;
+}
+
+.der {
+    display: block;
+    width: 35%;
+}
+
+.der img {
+    width: 85%;
+    margin-top: 14%;
+    margin-left: -20%;
+
+}
